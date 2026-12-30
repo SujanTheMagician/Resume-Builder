@@ -4,7 +4,7 @@
   "description": "A modern, animated resume builder with live preview and PDF export",
   "private": true,
   "keywords": ["resume", "cv", "builder", "react", "pdf"],
-  "author": "Your Name <you@example.com>",
+  "author": "Sujan Anandh",
   "license": "MIT",
   "homepage": ".",
   "dependencies": {
